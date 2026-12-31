@@ -4,7 +4,6 @@ Code format inspired by: https://www.w3schools.com/css/css_website_layout.asp
 
 @charset "UTF-8";
 @import url(font-awesome.min.css);
-@import url("http://fonts.googleapis.com/css?family=Source+Sans+Pro:200");
 
 /* Reset */
 
@@ -380,6 +379,7 @@ Code format inspired by: https://www.w3schools.com/css/css_website_layout.asp
 /* Wrapper */
 
 	#wrapper {
+		position: relative;
 		max-width: 68em;
 		width: 100%;
 		margin: 0 auto;
@@ -430,7 +430,9 @@ Code format inspired by: https://www.w3schools.com/css/css_website_layout.asp
 			#header .avatar img {
 				border-radius: 100%;
 				display: block;
-				width: 10em;
+				width: 13em;
+				height: 13em;
+				object-fit: cover;
 			}
 
 		@media screen and (max-width: 1280px) {
@@ -445,7 +447,7 @@ Code format inspired by: https://www.w3schools.com/css/css_website_layout.asp
 			height: inherit;
 			line-height: inherit;
 			position: absolute;
-			right: 1.25em;
+			right: 2em;
 			top: 0;
 			vertical-align: middle;
 		}
@@ -482,7 +484,23 @@ Code format inspired by: https://www.w3schools.com/css/css_website_layout.asp
 						top: -0.075em;
 						vertical-align: middle;
 					}
-}
+
+		@media screen and (max-width: 736px) {
+
+			#header {
+				padding-top: 1em;
+			}
+
+			#header nav {
+				position: static;
+				margin-bottom: 2em;
+			}
+
+				#header nav ul li, #header nav ul li:first-child {
+					margin: 0 0.6em;
+				}
+
+		}
 
 /* Footer */
 
